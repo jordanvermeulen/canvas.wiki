@@ -32,4 +32,15 @@ function keep score = +1/5 secs
 
 -playerYpos increase = spacebar
 
+**Events**
+keydown// runs keypressed function
 
+**PLayer move**
+
+if keypressed == true
+
+then change player ypos
+
+**makeDefender(barriers/ levels)**
+
+create barriers and push into screen from right to left
