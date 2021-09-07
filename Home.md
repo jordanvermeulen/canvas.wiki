@@ -1,7 +1,7 @@
 covid 19 attacker
 
 -go for as long as you can without touching the needles
-
+insert covid 19 ad theme for when dr bloomfield is input
 will have the score as amount of cases and once the score has reached a checkpoint dr ashley bloomfield will make an announcement
 **variables**
 
