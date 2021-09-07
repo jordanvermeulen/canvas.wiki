@@ -1,7 +1,8 @@
--floaty mike
+covid 19 attacker
 
--go for as long as you can without touching the defender
+-go for as long as you can without touching the needles
 
+will have the score as amount of cases and once the score has reached a checkpoint dr ashley bloomfield will make an announcement
 **variables**
 
 -var playerXpos = num;
@@ -17,11 +18,11 @@ var PLAYER_SIZE = num;
 **functions**
 
 
--function player jump
+-function virus jump
 
-function defender move
+function needle move
 
- -function defender touch = end game
+ -function needle touch = end game
 
 
 function touch edge = end game
@@ -30,7 +31,7 @@ function touch edge = end game
 function keep score = +1/5 secs
 
 
--playerYpos increase = spacebar
+-covidYpos increase = spacebar
 
 **Events**
 keydown// runs keypressed function
