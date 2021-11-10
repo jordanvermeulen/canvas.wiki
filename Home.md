@@ -151,7 +151,9 @@ colorRect
 
 **Describe 2 relevant implications **
 
-Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.   
+Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.
+
+Aesthetics =  ensuring that the program looks good and has distinguishable objects that the user can clearly see.
 
  
 
