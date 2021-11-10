@@ -149,13 +149,13 @@ colorRect
 ///
 
 
-Describe 2 relevant implications 
+**Describe 2 relevant implications **
 
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.   
 
  
 
-explaining 2 relevant implications 
+**explaining 2 relevant implications **
 
  
 
