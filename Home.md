@@ -3,8 +3,12 @@ covid 19 attacker
 -covid virous will attempt to avoid the vaccine syringes with the aim of trying to go the furthest therefore infecting the most people
 insert covid 19 ad theme for when dr bloomfield is input
 will have the score as amount of cases and once the score has reached a checkpoint dr ashley bloomfield will make an announcement
-**variables**
 
+rules are to not touch the syringe to cause as many cases as you can.
+
+
+**variables**
+ 
 -var playerXpos = num;
 
 var playerYpos = num;
