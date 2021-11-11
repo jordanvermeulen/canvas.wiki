@@ -25,6 +25,7 @@ var PLAYER_SIZE = num;
 -what vars, constants and functions needed
 **functions**
 
+function makenemy ; makes enemy and duplicatesb bottom row and gves spwn point to roll acrosss screen
 
 -function virus jump
 
