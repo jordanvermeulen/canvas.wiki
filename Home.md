@@ -21,6 +21,7 @@ var playerXspeed = num;
 
 var playerYspeed = num;
 
+var userName
 var PLAYER_SIZE = num;
 -what vars, constants and functions needed
 **functions**
