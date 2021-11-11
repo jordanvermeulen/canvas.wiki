@@ -6,6 +6,10 @@ will have the score as amount of cases and once the score has reached a checkpoi
 
 rules are to not touch the syringe to cause as many cases as you can.
 
+userName + ' caused ' + score + ' cases of COVID-19 during the outbreak, but we have eliminated it', 10, 600, '24px impact', 'white'
+
+'there are ' + score + ' current cases of ' + userName , 10, 40, '28px impact', 'black'
+
 
 **variables**
  
